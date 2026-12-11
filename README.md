@@ -140,7 +140,7 @@ If the system hotspot is already on, the button stays disabled until it is turne
 - Use residential proxies, mobile ones preferably.
 - Make sure the device cannot automatically connect to any other networks that would reveal the real location.
 - Turn off GPS.
-- If a phone is connecting, remove the SIM card or enable airplane mode.
+- If a phone is going to be connected, remove the SIM card or enable airplane mode.
 - Reboot the device before connecting to the proxied network.
 
 ### Project layout
