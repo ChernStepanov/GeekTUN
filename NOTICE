@@ -1,0 +1,11 @@
+GeekTUN bundles the following third-party components.
+
+OpenDyslexic
+Copyright (c) 2019 Abbie Gonzalez, with Reserved Font Name OpenDyslexic.
+Licensed under the SIL Open Font License, Version 1.1.
+Full license text: app/assets/fonts/OFL.txt
+
+sing-box (downloaded by scripts/fetch-core.sh, not stored in this repository)
+Copyright (c) SagerNet and contributors.
+Licensed under the GNU General Public License, Version 3.0 or later.
+Source: https://github.com/SagerNet/sing-box
