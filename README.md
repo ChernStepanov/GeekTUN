@@ -45,8 +45,7 @@ If the system hotspot is already on, the button stays disabled until it is turne
 
 ## Limitations
 
-- The VPN has to be connected before sharing starts.
-- IPv6 traffic from connected devices is not routed into the tunnel.
+- IPv6 traffic is blocked.
 
 ## Recommendations
 

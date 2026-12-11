@@ -169,6 +169,8 @@ final class HotspotController {
                 + " -m comment --comment " + FIREWALL_TAG + "\n"
                 + "iptables -I tetherctrl_FORWARD 1 -i $vpn -o $ap -j ACCEPT"
                 + " -m comment --comment " + FIREWALL_TAG + "\n"
+                + "ip6tables -I tetherctrl_FORWARD 1 -i $ap -j DROP"
+                + " -m comment --comment " + FIREWALL_TAG + "\n"
                 + "ip rule add pref " + RULE_PRIORITY + " from $net lookup " + ROUTE_TABLE + "\n"
                 + "ip route add default dev $vpn table " + ROUTE_TABLE + "\n"
                 + "ip route add blackhole default table " + ROUTE_TABLE + " metric 1000\n"
@@ -192,6 +194,8 @@ final class HotspotController {
                 + " -m comment --comment " + FIREWALL_TAG + "\n"
                 + "iptables -I tetherctrl_FORWARD 1 -i " + TUN_DEVICE + " -o $ap -j ACCEPT"
                 + " -m comment --comment " + FIREWALL_TAG + "\n"
+                + "ip6tables -I tetherctrl_FORWARD 1 -i $ap -j DROP"
+                + " -m comment --comment " + FIREWALL_TAG + "\n"
                 + "ip rule add pref " + RULE_PRIORITY + " from $net lookup " + ROUTE_TABLE + "\n"
                 + "ip route add default dev " + TUN_DEVICE + " table " + ROUTE_TABLE + "\n"
                 + "ip route add blackhole default table " + ROUTE_TABLE + " metric 1000\n"
@@ -205,7 +209,9 @@ final class HotspotController {
 
     private String removeFirewallRules() {
         return "iptables -S tetherctrl_FORWARD 2>/dev/null | grep " + FIREWALL_TAG
-                + " | sed 's/^-A/-D/' | while read rule; do iptables $rule >/dev/null 2>&1; done\n";
+                + " | sed 's/^-A/-D/' | while read rule; do iptables $rule >/dev/null 2>&1; done\n"
+                + "ip6tables -S tetherctrl_FORWARD 2>/dev/null | grep " + FIREWALL_TAG
+                + " | sed 's/^-A/-D/' | while read rule; do ip6tables $rule >/dev/null 2>&1; done\n";
     }
 
     private static String readValue(String output, String prefix) {
