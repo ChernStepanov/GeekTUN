@@ -1,6 +1,18 @@
-# GeekTUN
+<p align="center">
+  <img src="docs/icon.png" width="120" alt="GeekTUN">
+</p>
 
-[Русский](#русский) · [English](#english)
+<h1 align="center">GeekTUN</h1>
+
+<p align="center">Wi-Fi hotspot through the phone's VPN. TTL masking. Root only.</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue.svg"></a>
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Android%2011%2B%20%C2%B7%20arm64-3DDC84.svg">
+  <img alt="Root" src="https://img.shields.io/badge/root-required-orange.svg">
+</p>
+
+<p align="center"><a href="#русский">Русский</a> · <a href="#english">English</a></p>
 
 ## Русский
 
