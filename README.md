@@ -25,7 +25,7 @@
 ### Что умеет
 
 - Раздаёт Wi-Fi, а интернет на подключённых устройствах передаётся через активный туннель VPN.
-- Есть фиксация TTL, длина маршрута маскируется древним обходом через подмену TTL.
+- Длина маршрута маскируется древним обходом через подмену TTL.
 
 ### Требования
 
@@ -97,7 +97,7 @@ If the tunnel stops working, traffic is blocked and does not reveal the real IP.
 ### Features
 
 - Shares Wi-Fi and routes connected devices through the active VPN tunnel.
-- TTL fixation, the hop count is masked with the old bypass through TTL substitution.
+- The hop count is masked with the old bypass through TTL substitution.
 
 ### Requirements
 
